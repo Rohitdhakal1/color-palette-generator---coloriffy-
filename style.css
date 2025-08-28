@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F9F9F9; 
+    font-family: 'Figtree', sans-serif;
+    color: #3D405B;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #05023c1b;
+    border: 1px solid #F0F0F0;
+    border-radius: 1rem;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 800px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+}
+
+h1::after {
+    display: none;
+}
+
+.generate-btn {
+    background: #81B29A; 
+    color: #ffffff;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 2.5rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.generate-btn:hover {
+    background-color: #78a38c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(129, 178, 154, 0.3);
+}
+
+.generate-btn:active {
+    transform: translateY(0);
+}
+
+.palette-container {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+
+.color-box {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #F0F0F0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.color-box:hover {
+    transform: translate(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.color {
+    height: 120px;
+}
+
+.color-info {
+    background-color: #FDFDFD;
+    padding: 0.75rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.hex-value {
+    font-weight: 600;
+}
+
+.copy-btn {
+    color: #A9A9A9;
+    margin-left: 8px;
+    transition: color 0.2s;
+}
+
+.copy-btn:hover {
+    color: #3D405B;
+}
+
+@media(max-width: 768px) {
+    .container { padding: 1.5rem; }
+    .color { height: 100px; }
+}
